@@ -299,3 +299,118 @@ revenue while keeping margin within an acceptable band.
 Use this as **decision support**, not an automatic rule: verify against partner strategy,
 inventory constraints and upcoming campaigns.
 """)
+
+# ==========================================================
+# WRITTEN EXPLANATION SECTION (REQUIREMENT OF THE ASSIGNMENT)
+# ==========================================================
+
+st.markdown("---")
+st.markdown("## 📘 Dashboard Narrative & Explanation")
+st.write("Below is the written narrative required by the assignment, integrated into the dashboard for clarity.")
+
+with st.expander("### 1. Problem Context"):
+    st.markdown("""
+Whirlpool operates across multiple trading partners and product categories, making it difficult 
+to track sales performance, pricing behavior, discount strategies, and SKU-level demand in a 
+single place. Although the SellOut dataset provides rich historical information about monthly 
+units sold, prices, discounts, and trading partners, users often struggle to interpret all 
+this information quickly.
+
+This dashboard is designed to solve that problem by integrating **visual analytics, KPIs, and 
+machine learning predictions** to support commercial decision-making.
+""")
+
+with st.expander("### 2. User Persona"):
+    st.markdown("""
+**Name:** Ana Torres  
+**Role:** Whirlpool Sales & Pricing Analyst  
+**Responsibility:** Optimize pricing and sell-out performance for key trading partners.  
+**Pain Points:**  
+- Difficult to manually combine sell-out, discounts, and pricing trends.  
+- Hard to compare trading partners without a unified view.  
+- Needs ML-driven insights but must also validate them with business intuition.
+
+**Impact of Data-Driven Decisions:**  
+Better pricing decisions can increase volume, grow revenue, reduce overstock, and help negotiation 
+with retailers.
+""")
+
+with st.expander("### 3. Dashboard Walkthrough"):
+    st.markdown("""
+**Step 1 – The user begins with the filters on the left**  
+They select the Trading Partner, Category, and Month. This updates the view context.
+
+**Step 2 – KPI Cards**  
+The user immediately sees:  
+- **Total Sell-Out Units**  
+- **Net Revenue**  
+- **Average Discount**  
+- **Active SKUs**
+
+These KPIs quickly summarize performance relative to the previous year.
+
+**Step 3 – Navigate to the tabs**  
+- **Sell-Out Tab:** Shows historical trends and distribution across partners, categories, and SKUs.  
+- **Revenue & Margin Tab:** Provides financial context needed for price decisions.  
+- **ML Predictions Tab:** Shows predicted future sell-out, optimal pricing suggestions, and revenue scenarios.
+
+The flow goes from context → detail → prediction → decision support.
+""")
+
+with st.expander("### 4. Machine Learning Results & Limitations"):
+    st.markdown("""
+The ML section provides three key outputs:
+
+- **Predicted next-month sell-out:** Helps estimate expected demand.  
+- **Recommended price change:** Suggests the optimal price adjustment based on historical patterns.  
+- **Model performance (R² & MAPE):** Helps the user understand how reliable the model is.
+
+**Important Limitations:**  
+- ML predictions are based on historical SellOut behavior, which may not reflect new promotions.  
+- New SKUs or SKUs with limited history may produce less accurate estimates.  
+- Extreme price changes may fall outside the model's training data.  
+
+Users are encouraged to treat ML results as **decision support, not absolute truth**.
+""")
+
+with st.expander("### 5. Sample Use Case (How the Dashboard Is Used)"):
+    st.markdown("""
+**Scenario:** Ana selects:
+- Trading Partner: *Liverpool*  
+- Category: *Refrigerators*  
+- Month: *January 2022*
+
+**What she sees:**
+- Sell-Out trend shows an upward pattern.
+- Liverpool is contributing ~14,200 units.
+- Average discounts have decreased vs last year.
+- Top SKUs show strong performance in REF-01 and REF-02.
+
+**ML Insights:**  
+The model predicts next-month sell-out will be **6,120 units** at the current price level.  
+It also recommends a **-2.5% price change**, which could increase volume by **8–10%**.
+
+**Supporting evidence:**  
+- Revenue vs Price curve peaks around a slight price decrease.  
+- Margin levels per category remain stable.  
+- Trading partner comparison shows Liverpool is responsive to moderate price adjustments.
+
+**Decision:**  
+Ana decides to propose a **2% price decrease** to Liverpool, balancing ML recommendations with her business knowledge.  
+This improves volume potential without hurting margins significantly.
+
+This example demonstrates how the dashboard integrates  
+**analytics + ML + business context → into a clear decision path**.
+""")
+
+with st.expander("### 6. Conclusion"):
+    st.markdown("""
+This dashboard satisfies the challenge’s objective by combining:
+- Rich visual exploration  
+- Business KPIs  
+- Machine learning predictions  
+- A transparent narrative for how users reach decisions  
+
+It supports Whirlpool analysts by turning complex SellOut data into clear, 
+actionable commercial insights.
+""")
